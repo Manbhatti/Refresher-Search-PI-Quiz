@@ -1,0 +1,6 @@
+{
+  "name": "DS Refresher & Physical Intervention Study Hub",
+  "description": "Protected SIA Door Supervisor Refresher & Physical Intervention interactive study workbook with user authentication and administrator portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

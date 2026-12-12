@@ -1,0 +1,13 @@
+# Protect optional config files if uploaded alongside dist/ in cPanel public_html
+<IfModule mod_authz_core.c>
+  <FilesMatch "^(\.env.*|package(-lock)?\.json|tsconfig\.json)$">
+    Require all denied
+  </FilesMatch>
+</IfModule>
+
+<IfModule !mod_authz_core.c>
+  <FilesMatch "^(\.env.*|package(-lock)?\.json|tsconfig\.json)$">
+    Order allow,deny
+    Deny from all
+  </FilesMatch>
+</IfModule>
